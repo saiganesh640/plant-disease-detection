@@ -1,30 +1,169 @@
-# Python
-__pycache__/
-*.pyc
+
+# ==========================================
+# PLANT DISEASE DETECTION - GITIGNORE
+# ==========================================
+
+# 1. Dataset - NEVER upload company dataset
+data/
+
+# 2. Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# 3. Python virtual environment
 venv/
 .venv/
+env/
+ENV/
 
-# Jupyter
+# 4. Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 5. Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
-# Environment variables
-.env
+# 6. Node.js dependencies
+node_modules/
+frontend/node_modules/
 
-# Model files
-*.h5
-*.keras
-*.pkl
-*.joblib
-*.pt
-*.pth
+# 7. Frontend build output
+dist/
+frontend/dist/
+build/
+frontend/build/
 
-# Dataset files
-data/raw/*
-data/processed/*
+# 8. Logs and temporary files
+*.log
+logs/
+*.tmp
+*.temp
 
-# IDE
+# 9. IDE and editor files
 .vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
 
-# System
+# 10. Operating system files
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# 11. Test and coverage output
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# 12. Python packaging
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# 13. Local database files
+*.sqlite
+*.sqlite3
+*.db
+
+# 14. Backup files
+*.bak
+*.old
+*~
+
+# ==========================================
+# KEEP IMPORTANT PROJECT FILES
+# ==========================================
+# Source code, trained models, CSV evaluation
+# reports, README and requirements stay trackable.
+
+# ==========================================
+# PLANT DISEASE DETECTION - GITIGNORE
+# ==========================================
+
+
+# 2. Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# 3. Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# 4. Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 5. Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# 6. Node.js dependencies
+node_modules/
+frontend/node_modules/
+
+# 7. Frontend build output
+dist/
+frontend/dist/
+build/
+frontend/build/
+
+# 8. Logs and temporary files
+*.log
+logs/
+*.tmp
+*.temp
+
+# 9. IDE and editor files
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# 10. Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# 11. Test and coverage output
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# 12. Python packaging
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+
+# 13. Local database files
+*.sqlite
+*.sqlite3
+*.db
+
+# 14. Backup files
+*.bak
+*.old
+*~
+
+# ==========================================
+# KEEP IMPORTANT PROJECT FILES
+# ==========================================
+# Source code, trained models, CSV evaluation
+# reports, README and requirements stay trackable.
+.env
+.env.*
+!.env.example

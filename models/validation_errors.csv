@@ -1,0 +1,6 @@
+image_path,actual,predicted,confidence
+data\Tomato\Late_blight\0ab172fa-ac7b-4a3e-90c8-0708703eb3bb___RS_Late.B_5572.JPG,Tomato___Late_blight,Tomato___Early_blight,97.09
+data\Apple\Apple_scab\aba69098-9c79-46cc-ba1f-6f88a456b56f___FREC_Scab_3039.JPG,Apple___Apple_scab,Apple___healthy,33.16
+data\Maize\Northern_Leaf_Blight\033219ed-54a8-4f95-ab72-c87b90189006___RS_NLB_3818_copy_2.jpg,Maize___Northern_Leaf_Blight,Maize___Cercospora_leaf_spot_Gray_leaf_spot,54.04
+data\Maize\Northern_Leaf_Blight\201bc21a-5372-4c91-a263-ea36ed96665a___RS_NLB_4628.JPG,Maize___Northern_Leaf_Blight,Maize___Cercospora_leaf_spot_Gray_leaf_spot,74.86
+data\Potato\healthy\ec6e43d3-512d-4908-99f2-c9e2a0be54be___RS_HL_4202.JPG,Potato___healthy,Bell_pepper___healthy,72.74

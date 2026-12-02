@@ -1,0 +1,16 @@
+image_path,actual,predicted,confidence
+data\Maize\Cercospora_leaf_spot_Gray_leaf_spot\cb07e000-acb9-44cc-abda-a4549ebe6037___RS_GLSp_4417.JPG,Maize___Cercospora_leaf_spot_Gray_leaf_spot,Maize___Northern_Leaf_Blight,92.91
+data\Tomato\Septoria_leaf_spot\d1625af9-76db-4c53-8d88-c53e96885943___Matt.S_CG_2585.JPG,Tomato___Septoria_leaf_spot,Apple___Black_rot,59.54
+data\Tomato\Septoria_leaf_spot\5e23a1a8-d7b8-4bf4-9f02-941159d8ed44___JR_Sept.L.S_8382.JPG,Tomato___Septoria_leaf_spot,Tomato___Early_blight,94.56
+data\Potato\Late_blight\0eb28ea9-c9e4-4999-9de2-835682241e53___RS_LB_2708.JPG,Potato___Late_blight,Potato___healthy,52.44
+data\Tomato\Late_blight\7616d956-c144-4105-9972-5f747c5159a6___RS_Late.B_5600.JPG,Tomato___Late_blight,Apple___healthy,87.57
+data\Apple\healthy\556b0ba0-dfb0-45de-9806-c6c068a8149d___RS_HL_5644.JPG,Apple___healthy,Peach___healthy,90.61
+data\Tomato\Leaf_Mold\86bcc70f-66dd-40ec-8bf5-d260f58cb25d___Crnl_L.Mold_7004.JPG,Tomato___Leaf_Mold,Tomato___Late_blight,31.98
+data\Maize\Northern_Leaf_Blight\6f25e428-12b2-43ab-ad91-6e20df3c35af___RS_NLB_3899.JPG,Maize___Northern_Leaf_Blight,Maize___Cercospora_leaf_spot_Gray_leaf_spot,91.0
+data\Maize\Northern_Leaf_Blight\de023021-3b7a-4b88-bb83-7bcb09f80b6a___RS_NLB_4666_copy.jpg,Maize___Northern_Leaf_Blight,Maize___Cercospora_leaf_spot_Gray_leaf_spot,90.95
+data\Maize\Northern_Leaf_Blight\cc76de91-e4bf-4d71-a74f-0f2a28ce7f9b___RS_NLB_4013.JPG,Maize___Northern_Leaf_Blight,Maize___Cercospora_leaf_spot_Gray_leaf_spot,83.05
+data\Tomato\Late_blight\13adbb9e-c4e1-46bd-8621-ae351dd464ca___RS_Late.B_6595.JPG,Tomato___Late_blight,Potato___Late_blight,89.63
+data\Potato\Late_blight\cba4be0b-2554-4a9e-8dd0-94cbb2467388___RS_LB_3335.JPG,Potato___Late_blight,Tomato___Late_blight,82.4
+data\Grape\Leaf_blight_(Isariopsis_Leaf_Spot)\f681ecc4-ed9e-459f-b192-75c3060fac2a___FAM_L.Blight_4986.JPG,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),Grape___Black_rot,66.56
+data\Tomato\Target_Spot\cdd07dd3-e5c4-4f5f-bee9-0cd35e541d2d___Com.G_TgS_FL_0663.JPG,Tomato___Target_Spot,Tomato___healthy,61.68
+data\Tomato\Late_blight\726a5ae7-e33b-4854-a872-71318ec3a493___RS_Late.B_5538.JPG,Tomato___Late_blight,Potato___Late_blight,77.2
